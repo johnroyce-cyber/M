@@ -1,0 +1,340 @@
+body{
+    
+}
+
+.heroe-page{
+    height: 700px;
+    background-color: #b9c1cc;
+}
+    
+.heroe{
+    margin-left: 400px;
+    margin-top: 50px;
+    width: 40%;
+    object-fit: cover;
+   
+
+}
+    
+
+.flex-body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 30%;
+    margin-top: 40px;
+    position: absolute;
+    top: 100px; 
+    right: 200px;
+    justify-self: end;
+    
+
+}
+.first{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+   
+}
+.second{
+   display: flex;
+    flex-direction: row; 
+    gap: 10px;
+}
+
+.first-1{
+    background-color: white;
+    justify-content: center;
+    /* padding-left: 30px;
+    padding-right: 30px;
+     */
+}
+.second-1{
+    background-color: white;
+    
+}
+.abt-icon{
+    font-size: 20px;
+    background-color:gainsboro ;
+    padding: 10px 15px 10px 15px;
+    border-radius:100% ;
+    margin-bottom: 10px;
+    margin-top:20px;
+}
+h3{
+    margin-bottom: 6px;
+    font-size: 20px;
+}
+.bulb-text{
+    font-style: italic;
+       margin-bottom: 10px; 
+       font-size: 13px;
+       padding-left: 30px;
+       padding-right: 30px;
+
+}
+
+.bulb-button{
+    background:transparent;
+    text-transform: uppercase;
+    border: 0px;
+    border-bottom: 1px solid black;
+       margin-bottom: 15px;
+       font-size: 10px;
+}
+
+.add{
+    background-color: white;
+    width: 350px;
+    /* height: 200px; */
+    position: absolute;
+    bottom: 30px;
+    left: 300px;
+}
+
+.add-text{
+    font-size: 50px;
+    font-weight:350 ;
+    margin-left: 30px;
+    line-height: 55px;
+    
+}
+
+.flex-button-text{
+    display: flex;
+    flex-direction:row;
+}
+
+
+/* SECTION 2 STARTS HERE  */
+
+
+
+.s2-benefits{
+    /* width: 70%; */
+    justify-self: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.flex-benefits{
+    display: flex;
+    flex-direction:row;
+    gap: 100px;
+}
+.Benefits-head{
+    margin-top: 100px;
+}
+
+.b-text-head{
+    font-size: 32px;
+    font-weight: 400;
+}
+.icon-text-flex{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+
+}
+
+.benefits-card{
+ display: flex;
+ flex-direction: column;
+ gap: 0px;
+ width: 250px;
+ height: 400px;
+    background-color: #f2f2f2;
+   padding-top: 100px;
+}
+
+
+.b-card-text{
+   font-size: 13px;
+   padding:0px 20px 0px 20px ;
+   
+}
+.Benefits-goal{
+    margin-top: 100px;
+}
+
+
+.goals-text{
+    font-size:15px;
+}
+
+
+/* SECTION 3 COMPANY */
+
+
+.s3-company{
+    background-color: #b9c1cc; 
+    /* margin-bottom: 100px; */
+  
+
+}
+
+.flex-company-img{
+    display: flex;
+    flex-direction: row;
+    /* gap: 180px; */
+    /* justify-self: center; */
+    padding-left: 250px;
+    padding-bottom: 100px;
+
+}
+
+.company-logo{
+    width: 120px;
+    height: 120px;
+    border-radius: 100%;
+    margin-top: 80px;
+    margin-right: 180px;
+    margin-left: 20px;
+}
+
+.brown-suit-woman{
+    width: 450px;
+    height: 500px;
+    object-fit: cover;  
+    margin-top: 40px;
+}
+
+.company-position{
+   background-color:white;
+   width: 450px;
+   position: absolute;
+   padding: 0px 20px;
+   left: 240px;
+   top: 37.8cm;
+    padding-bottom: 20px;
+}
+
+.company-text{
+    padding-top: 20px;
+    font-size: 15px;
+    
+}
+
+.company-button{
+    font-size: 10px;
+    padding: 10px 20px;
+    background: transparent;
+    border:solid #b9c1cc;
+   
+}
+/* section 4 buget */
+.great{
+    font-size: Raleway, sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    color: black;
+}
+.fin{
+    font-family: "Open Sans", sans-serif;
+    font-size: 11px;
+    color: black;
+    margin: 0px 450px;
+}
+.free{
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+
+.budget_head {
+    text-align: center;
+    margin: 50px;
+}
+/*
+.buget1{
+padding: 0px 240px;
+padding-bottom: 10px;
+}
+.bugest-img{
+
+}
+.bugest2{
+padding: 0px 240px;
+} */
+
+.flex_budget_img{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.buget_icon{
+    background-color: aliceblue;
+    width: 120px;
+    border-radius:50% ;
+    padding: 40px;
+}
+.flex_budget_img{
+    width: 60%;
+    justify-self: center;
+}
+
+.about_budget_mail{
+      background-image:  linear-gradient(rgba(190, 189, 189, 0.5), rgba(169, 168, 168, 0.5)),
+        url(men.jpg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 70px 20px 70px 20px;
+}
+
+.flex_budget_horizontal{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+}
+.about_budget{
+    background-image: linear-gradient(rgba(190, 189, 189, 0.5), rgba(169, 168, 168, 0.5)), url( calculator-hand.jpg) ;
+    background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 70px 20px 70px 20px;
+}
+.about_budget_im{
+    background-image: linear-gradient(rgba(190, 189, 189, 0.5), rgba(169, 168, 168, 0.5)), url(man-checking.jpg);
+    background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 70px 20px 70px 20px;
+}
+.about_budget_iml{
+    background-image: linear-gradient(rgba(190, 189, 189, 0.5), rgba(169, 168, 168, 0.5)), url(shaking-hand.jpg);
+    background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding: 70px 20px 70px 20px;
+}
+.budgest_heading{
+    font-size: 25px ;
+    font-weight: 700 ;
+    font-family: Raleway, sans-serif ;
+    color: black;
+}
+.budgest_text{
+    font-size: 15px ;
+    font-family: "Open Sans", sans-serif ;
+    color: black;
+    
+}
+/* section 5_strategy consult */
+.strategy{
+    font-family: Raleway, sans-serif;
+    font-size: 40px ;
+    font-weight: 400;
+    color: black;
+}
+.management{
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    color: black;
+    margin: 0px 510px;
+}
+.consulting{
+    justify-items: center ;
+}
